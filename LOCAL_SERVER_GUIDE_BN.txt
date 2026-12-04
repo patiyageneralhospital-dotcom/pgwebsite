@@ -1,0 +1,12 @@
+PGH Website — Local Secure Server / SQLite Prototype
+
+১. Python 3.10+ ইনস্টল থাকতে হবে।
+২. এই PGH_Website ফোল্ডারে Terminal/Command Prompt খুলুন।
+৩. নিরাপদ পাসওয়ার্ড সেট করুন:
+   Windows PowerShell: $env:PGH_ADMIN_PASSWORD="নিজের-গোপন-কমপক্ষে-১২-অক্ষরের-পাসওয়ার্ড"
+   Linux/macOS: export PGH_ADMIN_PASSWORD='your-own-long-private-password'
+৪. চালু করুন: python pgh_local_server.py
+৫. ব্রাউজারে যান: http://127.0.0.1:8765/login.html
+৬. Admin Dashboard থেকে SQLite Content Sync ও Complete Backup ব্যবহার করুন।
+
+সীমাবদ্ধতা: এটি স্থানীয় প্রোটোটাইপ, উৎপাদন/লাইভ সার্ভার নয়। SQLite sync ম্যানুয়াল; IndexedDB মিডিয়া পৃথক সম্পূর্ণ JSON Backup-এ থাকে। এটি HTTPS বা অনলাইন বহু-ব্যবহারকারী অনুমোদন ব্যবস্থা নয়। প্রকৃত রোগীর ব্যক্তিগত/চিকিৎসা তথ্য রাখবেন না।

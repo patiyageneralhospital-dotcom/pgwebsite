@@ -1,0 +1,20 @@
+PGH Homepage — ১ ডিসেম্বর ২০২৬
+
+চূড়ান্ত সেকশন ক্রম:
+১ Slider
+২ কেন বেছে নেবেন (শুধু শিরোনাম ও বর্ণনা)
+৩ Specialties
+৪ Doctors
+৫ Health Packages
+৬ Hospital Services
+৭ Patient Stories
+৮ News & Media
+৯ Management + About
+১০ Contact + Map
+
+Why section-এর ফাঁকা জায়গা কমানো হয়েছে।
+Admin Dashboard > কেন বেছে নেবেন / Why Text থেকে শিরোনাম ও বর্ণনা পরিবর্তন করা যায়।
+পুরোনো ডেটা, CMS মডিউল এবং অন্যান্য পেজ মুছে ফেলা হয়নি।
+Homepage থেকে Quick Links, Health Companion, Blog, Corporate, More Care-এর আলাদা সেকশন সরানো হয়েছে; তাদের CMS ও ডিরেক্টরি ডেটা সংরক্ষিত আছে।
+
+নোট: এই সাইট স্থানীয় ব্রাউজার স্টোরেজ ব্যবহার করে। পুরোনো ডেটার ব্যাকআপ রাখুন এবং একই origin-এ পরীক্ষা করুন।

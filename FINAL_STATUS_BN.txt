@@ -1,0 +1,17 @@
+PGH Website — verified work and remaining deployment requirements (29 Nov 2026)
+
+কাজ করা হয়েছে:
+- আগের ওয়েবসাইটের assets ও CMS ফাইল সংরক্ষণ করে নতুন Admin UI অনুবাদ স্ক্রিপ্ট যুক্ত।
+- বাংলা/English বদলালে Admin-এর পরিচিত নির্দেশনা ও সতর্কবার্তা অনুবাদের ব্যবস্থা।
+- বিদ্যমান bilingual.js এবং CMS অনুবাদ ফিল্ড সংরক্ষিত।
+- JavaScript syntax এবং HTML script path পরীক্ষা।
+
+এখনও যাচাই/সম্পন্ন নয়:
+- সব চিকিৎসক/পরিচালকের নির্ভুল দ্বিভাষিক কনটেন্ট: অনুপস্থিত অনুবাদ মূল ডেটা থেকে অনুমান করা হয়নি।
+- Chrome/Android end-to-end পরীক্ষা: headless Chromium এই পরিবেশে সময়সীমা অতিক্রম করেছে।
+- Production database, server-side secure login, online appointment and report portal: এগুলো এই local HTML ZIP-এ নেই।
+- IndexedDB media export: JSON backup-এ আপলোড করা ছবির binary নেই।
+
+নিরাপত্তা: এই Admin prototype অনলাইনে public admin হিসেবে প্রকাশ করবেন না।
+ব্যবহার: ZIP Extract করে index.html; admin.html আলাদা খুলুন। একই browser/origin বজায় রাখুন।
+পুরোনো browser data পরিষ্কার করবেন না; প্রথমে JSON এবং ছবির আলাদা ব্যাকআপ রাখুন।

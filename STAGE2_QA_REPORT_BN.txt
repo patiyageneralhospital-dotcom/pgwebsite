@@ -1,0 +1,21 @@
+PGH Website — Stage 2 QA / সংশোধন প্রতিবেদন (৩ ডিসেম্বর ২০২৬)
+
+পরীক্ষিত ভিত্তি: PGH_Website_Stage1_Verified_Fixes_2026.zip-এর extracted PGH_Website
+
+যা পরীক্ষা করা হয়েছে:
+- ১৭টি HTML, ৩০টি JavaScript ও ৭টি CSS ফাইল গণনা
+- ৩০টি JavaScript ফাইলের node --check: সফল
+- HTML-এর স্থানীয় script/link/image/page রেফারেন্স: কোনো অনুপস্থিত ফাইল নেই
+- HTML-এর পুনরাবৃত্ত id: পাওয়া যায়নি
+- ৪০ জন চিকিৎসকের ডেটা/ছবির পূর্ববর্তী Stage 1 audit অবস্থা অপরিবর্তিত
+
+যে ত্রুটি সংশোধিত:
+- Homepage-এর চিকিৎসক কার্ড, বিভাগ ফিল্টার ও Appointment ডাক্তার নির্বাচনের তালিকায় draft/hidden চিকিৎসক অন্তর্ভুক্ত হওয়ার সম্ভাবনা বন্ধ করা হয়েছে।
+- Doctors Directory এবং Doctor Profile-এ আগেই Draft/Hidden filtering ছিল; সেটি অক্ষত।
+
+যা এই পরীক্ষায় নিশ্চিত করা সম্ভব হয়নি:
+- Chromium headless এখানে DOM আউটপুট দেয়নি; তাই প্রকৃত browser clicks, Add/Edit/Delete, ছবি upload, IndexedDB persistence, backup/restore roundtrip, responsive layout যাচাই হয়নি।
+- বাস্তব online appointment confirmation, secure patient report portal, backend, secure admin login, hosting এখনও তৈরি/সংযুক্ত নয়।
+- সব চিকিৎসকের ডিগ্রি, BMDC, সময়সূচি যাচাই করতে হাসপাতালের অনুমোদিত রেকর্ড দরকার।
+
+প্রকাশের আগে অবশ্যই: ডেটার ব্যাকআপ নিন; localhost-এ Chrome/Edge দিয়ে UI পরীক্ষা করুন; প্রকৃত রোগীর তথ্য local prototype-এ রাখবেন না।

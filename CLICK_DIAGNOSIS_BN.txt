@@ -1,0 +1,7 @@
+হোমপেজ ক্লিক পরীক্ষা — ৪ ডিসেম্বর ২০২৬
+
+সনাক্ত কোড অসংগতি: homepage-card-navigation.js প্রতিটি কার্ডের native anchor click preventDefault() করে পুনরায় window.location.assign() চালায়। এই দ্বৈত ব্যবস্থা অপ্রয়োজনীয়। index.html থেকে অতিরিক্ত script reference সরানো হয়েছে।
+
+কার্ডের সরাসরি href: Specialties -> specialties.html#ID, Packages -> directory.html?type=packages&id=ID।
+
+সীমাবদ্ধতা: এই পরিবেশে Chromium-এর প্রশাসনিক বাধার কারণে ব্যবহারকারীর ব্রাউজারে সমস্যার প্রকৃত কারণ এবং সংশোধনের সফলতা নিশ্চিত করা যায়নি।

@@ -1,0 +1,9 @@
+/* Shared PGH story adapter: old admin pgh_v3_stories + newer media editor. */
+(function(w){'use strict';const OLD='pgh_v3_stories',NEW='pgh_media_items_v1';
+const arr=k=>{try{const a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[]}catch{return []}};
+const normalized=x=>({id:String(x.id||''),type:'story',date:x.date||'',title_bn:x.title_bn||x.title||'',title_en:x.title_en||'',summary_bn:x.summary_bn||x.description_bn||x.description||'',summary_en:x.summary_en||x.description_en||'',body_bn:x.body_bn||x.description_bn||x.description||'',body_en:x.body_en||x.description_en||'',video:x.video||'',thumbnail:x.thumbnail||x.image||'',active:x.active!==false,published:x.active!==false,consent:x.consent===true});
+const all=()=>{const old=arr(OLD).map(normalized),other=arr(NEW).filter(x=>x.type==='story').map(normalized);const ids=new Set(old.map(x=>x.id));return [...old,...other.filter(x=>!ids.has(x.id))]};
+const publicStories=()=>all().filter(x=>x.active!==false&&x.consent===true);
+const upsert=x=>{const item={...x,active:x.published!==false,description:x.body_bn||x.summary_bn||'',description_bn:x.body_bn||x.summary_bn||'',description_en:x.body_en||x.summary_en||'',title:x.title_bn||x.title_en||'',image:x.thumbnail||'',consent:x.consent===true};const a=arr(OLD),i=a.findIndex(y=>String(y.id)===String(item.id));if(i>=0)a[i]={...a[i],...item};else a.push(item);localStorage.setItem(OLD,JSON.stringify(a));const b=arr(NEW).filter(y=>!(y.type==='story'&&String(y.id)===String(item.id)));localStorage.setItem(NEW,JSON.stringify(b))};
+const remove=id=>{localStorage.setItem(OLD,JSON.stringify(arr(OLD).filter(y=>String(y.id)!==String(id))));localStorage.setItem(NEW,JSON.stringify(arr(NEW).filter(y=>!(y.type==='story'&&String(y.id)===String(id)))))};
+w.PGHStoryStore={all,publicStories,upsert,remove,normalized};})(window);

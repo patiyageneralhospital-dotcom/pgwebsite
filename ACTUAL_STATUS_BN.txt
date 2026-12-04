@@ -1,0 +1,18 @@
+PGH — বাস্তব কোড সংশোধন ও অবশিষ্ট কাজ (29 Nov 2026)
+
+উৎস: PGH_Targeted_Fixes_2026.zip
+
+সম্পন্ন:
+- পূর্বের সমস্ত অ্যাসেট, doctor/management ডেটার কাঠামো, প্যাকেজের ১৭টি thematic image সংরক্ষণ।
+- bilingual.js-এ MutationObserver থেকে পুনঃপ্রয়োগের অনুরোধ requestAnimationFrame দিয়ে এক ফ্রেমে সীমাবদ্ধ করা হয়েছে।
+- Admin পেজে দ্বিভাষিক সহায়ক বার্তার কাঠামো যোগ হয়েছে।
+- ZIP integrity ও JavaScript syntax যাচাই করা হয়েছে।
+
+অসম্পূর্ণ / অতিরিক্ত ইনপুট প্রয়োজন:
+- সব পুরোনো doctor/management প্রোফাইলের সঠিক মানব-যাচাইকৃত বাংলা ও ইংরেজি অনুবাদ।
+- Admin-এর প্রতিটি dynamic form label ও message-এর পূর্ণ অনুবাদ।
+- Browser localStorage/IndexedDB-এর তথ্য এই ZIP-এ নেই; বর্তমান কম্পিউটার থেকে ব্যাকআপ না পেলে তা স্থানান্তর বা নিরাপদে মুছে ফেলা সম্ভব নয়।
+- অনলাইন database ও authentication: hosting, domain, server environment, credentials এবং deployment access প্রয়োজন।
+- Chrome এবং মোবাইলে পূর্ণ end-to-end পরীক্ষা এখনও সম্পন্ন হয়নি।
+
+নিরাপত্তা: পুরোনো browser data clear করবেন না। রোগীর ব্যক্তিগত তথ্য local prototype-এ রাখবেন না।

@@ -1,0 +1,11 @@
+PGH WEBSITE — REBUILT IMPROVED 2026
+
+1. Extract ZIP. Open PGH_Fixed_Website/index.html in Chrome.
+2. Use বাংলা/EN on the homepage and directory; it now changes the language without reloading the page and re-renders CMS cards.
+3. Admin Dashboard: PGH_Fixed_Website/admin.html. Export All JSON before importing or deleting anything.
+4. Existing browser localStorage/IndexedDB records are not deleted. New files cannot access your PC's browser storage remotely.
+5. Missing bilingual fields in user-entered medical content must be filled by authorized hospital staff. No automatic translation of doctor degrees, clinical test names or private messages is claimed.
+6. This is a LOCAL PROTOTYPE. It is not a production website or secure online database. Do not store patient records or passwords.
+7. For production: HTTPS hosting, authenticated backend, role-based access, server database, image storage and scheduled backups are required.
+
+Changes in this build: language toggle no longer reloads the page; CMS sections and doctor directory re-render after language change; logo failure fallback; preserved assets and existing CMS logic.

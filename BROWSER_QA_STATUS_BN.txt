@@ -1,0 +1,12 @@
+PGH চিকিৎসক বিভাগ — পরীক্ষা ও সংশোধন (১ ডিসেম্বর ২০২৬)
+
+সম্পন্ন: ২৯টি JavaScript ফাইলের node --check; সবগুলো সফল।
+পরীক্ষায় দেখা গেছে Admin-এ চিকিৎসক Add/Edit/Delete/Show-Hide-এর কোড আছে।
+চিকিৎসক ছবি IndexedDB-তে pgh-media: রেফারেন্স হিসেবে সংরক্ষিত হলেও Homepage, All Doctors ও Profile-এর ছবির অনুমোদিত URL প্যাটার্নে এটি ছিল না। এটি সংশোধন করা হয়েছে।
+All Doctors ও Profile পেজে media-store.js যুক্ত হয়েছে, যাতে আপলোডকৃত ছবি একই ব্রাউজারে লোড হতে পারে।
+
+সীমাবদ্ধতা: এই পরিবেশে Chromium-এ localhost এবং file URL দুটোই ERR_BLOCKED_BY_ADMINISTRATOR দেখিয়েছে। তাই প্রকৃত ব্রাউজারে Add/Edit/Delete, responsive visual এবং ছবি দেখা সফল হয়েছে বলে দাবি করা যাচ্ছে না।
+
+ব্যবহারকারী যাচাই: একই ব্রাউজারে admin.html থেকে পরীক্ষামূলক চিকিৎসক যোগ করুন, Edit, Hide/Show, Delete পরীক্ষা করুন। ছবি আপলোড করে Homepage, doctors.html, doctor-profile.html দেখুন। Chrome Developer Tools-এর Device Toolbar-এ 390px ও 768px পরীক্ষা করুন।
+
+এটি স্থানীয় প্রোটোটাইপ; রোগীর প্রকৃত তথ্য এখানে রাখবেন না।

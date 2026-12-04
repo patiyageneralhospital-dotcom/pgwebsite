@@ -1,0 +1,41 @@
+﻿ID,Doctor,Photo present,Published flag,Degree missing,Department missing,Chamber day missing,BMDC missing,Needs manual review
+pgh-doctor-2026-001,Dr. Kohinoor Akter Chowdhury,True,True,False,False,True,True,True
+pgh-doctor-2026-002,Dr. Md. Rezaul Karim,True,True,False,False,True,True,False
+pgh-doctor-2026-003,Dr. Syed Mohammad Azim Uddin,True,True,False,False,True,True,False
+doc_1795319788794,Dr. Daisy Barua,True,True,False,False,True,True,False
+pgh-doctor-2026-005,Dr. Muhammad Mubinul Haque Chowdhury,True,True,False,False,True,True,False
+pgh-doctor-2026-006,Dr. Shubhashish Chowdhury,True,True,False,False,True,True,False
+pgh-doctor-2026-007,Dr. Nur-E-Amrin Alim,True,True,False,False,True,True,False
+pgh-doctor-2026-008,Dr. Md. Mostafizur Rahman,True,True,False,False,True,False,False
+pgh-doctor-2026-009,Dr. Md. Arifuzzaman,True,True,False,False,True,True,True
+pgh-doctor-2026-010,Dr. A. S. M. Nazmul Abedin,True,True,False,False,True,True,False
+pgh-doctor-2026-011,Dr. Samia Sabur Sara,True,True,False,False,True,True,False
+pgh-doctor-2026-012,Dr. Md. Abbas Uddin Chowdhury,True,True,False,False,True,True,False
+pgh-doctor-2026-013,Dr. Md. Gias Uddin,True,True,False,False,True,False,True
+pgh-doctor-2026-014,Dr. Muhammad Saifuddin Khaled,True,True,False,False,True,True,False
+pgh-doctor-2026-015,Dr. Mahmud Ullah Faruqui,True,True,False,False,True,False,False
+doc_1795313737898,Dr. Ashfaq Ahmed,True,True,False,False,True,False,False
+pgh-doctor-2026-017,Dr. Hironmoy Dutta,True,True,False,False,True,True,False
+pgh-doctor-2026-018,Dr. Miftahul Jannat,True,True,False,False,True,True,False
+pgh-doctor-2026-019,Dr. Tanvir Ahmed,True,True,False,False,True,False,False
+doc_1795314852459,Dr. A. K. M. Mohiuddin Manik,True,True,False,False,True,True,False
+pgh-doctor-2026-021,Dr. Md. Shahidul Islam Bablu,True,True,False,False,True,True,False
+pgh-doctor-2026-022,Dr. Md. Mizanur Rashid Alamdar Jewel,True,True,False,False,True,True,False
+pgh-doctor-2026-023,Dr. Sujan Kumar Dhar,True,True,False,False,True,True,True
+pgh-doctor-2026-024,Dr. Ahmad Faruk,True,True,False,False,True,True,False
+pgh-doctor-2026-025,Dr. Md. Zainal Abedin,True,True,False,False,True,True,False
+pgh-doctor-2026-026,Dr. Md. Sakhawat Hossain,True,True,False,False,True,False,False
+pgh-doctor-2026-027,Dr. Mintu Dhar,True,True,False,False,True,True,False
+pgh-doctor-2026-028,Dr. Prabal Chakraborty,True,False,True,True,True,True,True
+pgh-doctor-2026-029,Dr. Sazzat Osmant,True,False,True,True,True,True,True
+pgh-doctor-2026-030,Dr. Syed Arif Uddin,True,True,False,False,True,True,False
+pgh-doctor-2026-031,Dr. Rupam Talukdar Babla,True,True,False,False,True,True,False
+doc_1795316247920,Dr. Kazi Farhana Noor,True,True,False,False,True,False,False
+doc_1795316620341,Dr. Sathi Dhar,True,True,False,False,True,True,False
+doc_1795315614221,Professor Dr. Mohammad Khorshed Alam,True,True,False,False,False,True,False
+pgh-added-20261202-1,Dr. Mohammad Aminul Islam,True,True,False,False,True,False,False
+pgh-added-20261202-2,Dr. Soumen Mitra,True,True,False,False,True,True,True
+pgh-added-20261202-3,Dr. Md. Abu Sufian Faisal,True,False,True,True,True,True,True
+pgh-added-20261202-4,Dr. Subarna Afrin,True,True,False,False,True,False,False
+pgh-added-20261202-5,Dr. Muhammad Humayun Rashid Chowdhury,True,True,False,False,True,True,True
+pgh-added-20261202-6,Dr. A.B.M. Abu Sufian,True,True,False,False,True,True,True

@@ -1,0 +1,26 @@
+পটিয়া জেনারেল হাসপাতাল অ্যান্ড ডায়াগনস্টিক — সমন্বিত ওয়েবসাইট নিরীক্ষা
+তারিখ: ৩০ নভেম্বর ২০২৬
+উৎস: ব্যবহারকারীর আপলোড করা PGH_Homepage_Duplicate_Why_Section_Removed_2026(2).zip
+
+নিশ্চিত যাচাই (ফাইল ও কোড ভিত্তিক):
+১. মূল HTML থেকে ‘পটিয়া জেনারেল হাসপাতালে কেন আসবেন?’ শিরোনামের প্রথম অংশটি বাদ আছে। ‘কেন পটিয়া জেনারেল হাসপাতালকে বেছে নিবেন?’ অংশটি রয়েছে।
+২. Homepage Specialties: বামে চিকিৎসক-রোগীর ছবি, ডানে ১৫টি কার্ড প্রতি পৃষ্ঠা, Previous/Next এবং সব স্পেশালিটি লিংক—সংশ্লিষ্ট HTML/JS/CSS রয়েছে।
+৩. ৩৭টি বিভাগ: ২৭টি Published এবং ১০টি Draft (উৎস JSON অনুসারে)।
+৪. নেভিগেশনে All Specialties-এর একটি লিংক আছে; News & Media-র বাংলা ও ইংরেজি data attribute আছে।
+৫. Doctor Profile ও Appointment Request পেজ এবং JS ফাইল আছে; WhatsApp-ভিত্তিক অনুরোধ, নিশ্চিত বুকিং নয়।
+৬. Admin, Doctor Content Editor, Specialty Editor এবং Health Packages-এর ফাইল রয়েছে।
+৭. সব HTML ফাইলের স্থানীয় href/src লক্ষ্য পরীক্ষা: কোনো অনুপস্থিত ফাইল পাওয়া যায়নি।
+৮. সব JavaScript ফাইল node --check পরীক্ষায় উত্তীর্ণ। HTML-এ কোনো duplicate id পাওয়া যায়নি।
+
+এই রিলিজে অতিরিক্ত ছোট সংশোধন:
+- Patient Stories নেভিগেশন লিংকে সুস্পষ্ট বাংলা/ইংরেজি লেবেল।
+- Homepage স্পেশালিটি কার্ডের ভাষা পরিবর্তন ও ফোকাসে পুনরায় রেন্ডার নিশ্চিত করার ইভেন্ট।
+
+অসম্পূর্ণ / সীমাবদ্ধতা:
+- Chromium চালিয়ে ওয়েবসাইটের end-to-end browser test করার চেষ্টা করা হয়েছিল, কিন্তু পরীক্ষার পরিবেশে local file এবং localhost উভয় নেভিগেশন ব্লক হয়েছে (ERR_BLOCKED_BY_ADMINISTRATOR)। তাই visual interaction, click-through, browser data persistence বা mobile QA সম্পূর্ণ পরীক্ষা হয়েছে বলা যাবে না।
+- পুরোনো ব্রাউজারের localStorage ও IndexedDB তথ্য ZIP-এর সঙ্গে স্বয়ংক্রিয়ভাবে স্থানান্তরিত হয় না। পুরোনো ডেটা মুছবেন না; আগে Backup নিন।
+- Admin login এখনও production-grade নিরাপদ authentication নয়; কেন্দ্রীয় database ও booking confirmation workflow নেই।
+- ডাক্তার/পরিচালনা পর্ষদের অনুবাদ ও চিকিৎসা বিষয়ক বিবরণ প্রকাশের আগে মানব-যাচাই প্রয়োজন।
+- Browser localStorage একই origin-এর অধীনে কাজ করে; আলাদা file:// অবস্থান বা ডিভাইসে sync নিশ্চিত নয়।
+
+ব্যবহার: ZIP extract করে PGH_Website/index.html খুলুন; বাস্তব hosting-এ প্রকাশের আগে HTTPS staging server-এ পূর্ণ QA করুন।

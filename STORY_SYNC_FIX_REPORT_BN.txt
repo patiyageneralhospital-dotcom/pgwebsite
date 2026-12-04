@@ -1,0 +1,11 @@
+PGH Patient Story Synchronization Fix
+কারণ: পুরোনো Admin Dashboard গল্প সংরক্ষণ করে pgh_v3_stories কী-তে, কিন্তু নতুন Homepage শুধু pgh_media_items_v1 কী পড়ছিল।
+সমাধান:
+- pgh-story-store.js: উভয় সংরক্ষণ পদ্ধতি পড়ে; পুরোনো Admin-এর তথ্যকে অগ্রাধিকার দেয়; ডুপ্লিকেট ID বাদ দেয়।
+- Homepage, All Stories ও Story Detail এখন একই তথ্য উৎস ব্যবহার করে।
+- পুরোনো Admin-এ রোগীর সম্মতি নিশ্চিত করার checkbox যুক্ত; আগের তথ্য অক্ষত।
+- নতুন Media Editor-এ গল্প Save/Edit/Delete করলে পুরোনো Admin-এর ডেটা সোর্সে একই পরিবর্তন হয়।
+- News & Media-এর আগের ডেটা অপরিবর্তিত।
+যাচাই: JavaScript syntax, HTML scripts, ZIP integrity এবং simulated storage synchronization.
+ব্যবহার: আগের একই Chrome ব্রাউজার ও একই লোকাল ওয়েবসাইট origin থেকে নতুন index.html খুলুন। পুরোনো Admin-এ রোগীর গল্প Edit করে লিখিত সম্মতি নিশ্চিত করুন, তারপর Save Changes করুন। গল্প Visible/Active রাখুন। এরপর Homepage refresh করুন। ভিডিও URL থাকলে Thumbnail ও বিস্তারিত প্লেয়ার পাওয়া যাবে।
+সীমাবদ্ধতা: LocalStorage browser/origin specific; অন্য ফোল্ডার বা file:// origin-এ ডেটা নাও পাওয়া যেতে পারে। নিরাপদ সার্ভারভিত্তিক Admin ও মিডিয়া স্টোরেজ এখনও প্রয়োজন। 

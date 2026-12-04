@@ -1,0 +1,26 @@
+PGH Stage 5 QA — 03 December 2026
+
+1. QA/test_stage4.py এর root path সংশোধিত।
+2. Media upload এখন কেবল JPEG, PNG, WebP গ্রহণ করে; SVG প্রত্যাখ্যান করে।
+3. Admin Login লোকাল সার্ভারে কাজ করে; তবে content browser Local Storage-এ থাকে, SQLite sync আলাদা।
+4. Chromium-এ file:// এবং http://127.0.0.1 পেজ খোলার চেষ্টা ERR_BLOCKED_BY_ADMINISTRATOR এ বাধাপ্রাপ্ত। তাই Admin Add/Edit/Delete, বাস্তব ছবি upload, Restore এবং mobile/desktop UI সম্পূর্ণ end-to-end যাচাই করা যায়নি।
+5. Domain/hosting, real appointment confirmation, lab integration অন্তর্ভুক্ত নয়।
+
+নিজের কম্পিউটারে চালানোর নিয়ম: PGH_Website/LOCAL_SERVER_GUIDE_BN.txt দেখুন।
+
+AUTOMATED TEST OUTPUT:
+PASS Public homepage HTTP 200
+PASS Admin redirects to login without login
+PASS SQLite API protected without login
+PASS Bad password rejected
+PASS Valid login accepted
+PASS Admin accessible after login
+PASS CSRF protection
+PASS SQLite save works
+PASS SQLite read persisted
+PASS Path traversal rejected
+PASS Private Python source blocked
+PASS Full media backup code exists
+PASS Doctor CRUD handlers present
+RESULT 13 / 13
+

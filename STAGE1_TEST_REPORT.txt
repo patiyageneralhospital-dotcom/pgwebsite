@@ -1,0 +1,23 @@
+PGH WEBSITE — STAGE 1 ACTUAL TEST REPORT (03 Dec 2026)
+
+Scope: static code audit and targeted repairs. No full browser end-to-end test performed.
+
+Doctor seed records: 40
+Doctor photo paths: 40
+Missing doctor photo files: 0 []
+JavaScript syntax files checked: 30
+JavaScript syntax failures: 0 []
+
+FIXED:
+1. Admin Show/Hide button now synchronizes doctor publication_status with active status.
+2. Public directory and profile refuse Draft/Hidden doctors even if active was left true.
+3. Backup export explicitly warns that IndexedDB uploaded image binaries are not backed up.
+4. Restore now checks storage writes and attempts rollback instead of silently claiming success on quota failures.
+
+NOT YET VERIFIED / NOT DONE:
+- Actual browser clicks, mobile rendering, image upload, cross-browser persistence.
+- Complete media-inclusive backup and restore (JSON alone is insufficient).
+- Secure server login, role permissions, database, real appointment booking, online report access, domain and HTTPS deployment.
+- Missing or conflicting doctor credentials, BMDC and chamber schedules must be verified with hospital records.
+
+CAUTION: This remains a LOCAL PROTOTYPE. Do not store patient data or passwords in browser localStorage.

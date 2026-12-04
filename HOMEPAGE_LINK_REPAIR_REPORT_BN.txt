@@ -1,0 +1,6 @@
+হোমপেজ প্যাকেজ ও স্পেশালিটি লিংক সংশোধন
+- Native HTML anchor navigation ব্যবহার করা হয়েছে; আগের preventDefault/JS redirect সরানো হয়েছে।
+- প্যাকেজ বিস্তারিত পেজে catalog fallback রাখা হয়েছে।
+- ছবি ও টেক্সটের decorative layer ক্লিক আটকাবে না।
+- প্যাকেজ/স্পেশালিটি তথ্য পরিবর্তন করা হয়নি।
+- JavaScript syntax ও static link test করা হয়েছে; বাস্তব ব্রাউজার click test এখানে নিশ্চিত করা যায়নি।

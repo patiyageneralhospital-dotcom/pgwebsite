@@ -1,0 +1,14 @@
+PGH INCREMENTAL RELEASE — 30 NOV 2026
+
+যুক্ত করা হয়েছে:
+- Doctor cards: Doctor Profile and Appointment Request buttons
+- Dedicated responsive doctor-profile.html with Bengali/English switch and profile fields
+- appointment.html: WhatsApp request form (NOT confirmed booking)
+- doctor-content-editor.html: optional bilingual profile fields and JSON export; browser-local only
+- Prior homepage, doctor records/photos, specialties and packages preserved
+
+অবশিষ্ট / production blockers:
+- Secure backend, authentication, central database, appointment queue/status, SMS confirmation, real multi-device synchronization
+- All existing content translations and real-browser acceptance tests
+- Validate medical service descriptions and physician biographies before publishing
+- Browser-local editor is not secure for deployment; do not publish admin tools publicly.

@@ -1,0 +1,17 @@
+PGH WEBSITE — STAGE 3 / ৩ ডিসেম্বর ২০২৬
+
+সংশোধন:
+1. Appointment doctor dropdown-এ Draft/Hidden চিকিৎসক বাদ দেওয়া হয়েছে।
+2. Backup Center-এ JSON Restore, ফরম্যাট/কী যাচাই, প্রিভিউ, স্পষ্ট সম্মতি, এবং ব্যর্থ হলে rollback চেষ্টা যুক্ত হয়েছে।
+3. Backup Center-এ মিডিয়া/IndexedDB ও সার্ভার ব্যাকআপের সীমাবদ্ধতা স্পষ্ট রাখা হয়েছে।
+
+যাচাই:
+- JavaScript syntax এবং HTML local links স্বয়ংক্রিয়ভাবে পরীক্ষা করা হয়েছে।
+- Chromium browser file:// ও localhost উভয় ক্ষেত্রেই ERR_BLOCKED_BY_ADMINISTRATOR; তাই বাস্তব click/visual QA করা যায়নি।
+- কোনো real backend, login, payment, confirmed appointment, laboratory report API, live hosting এই ZIP-এ নেই।
+
+প্রকাশের আগে দরকার:
+- হাসপাতালের অনুমোদিত doctor data, BMDC, schedules, contact info যাচাই।
+- সার্ভার/ডোমেইন/হোস্টিং, ডেটাবেস, authentication, lab/vendor API, privacy/security policy।
+- বাস্তব ব্রাউজার ও মোবাইলে end-to-end QA।
+- ব্যক্তিগত রোগীর তথ্য এই local prototype-এ সংরক্ষণ করবেন না।

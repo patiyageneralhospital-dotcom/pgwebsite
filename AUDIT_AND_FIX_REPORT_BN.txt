@@ -1,0 +1,28 @@
+PGH ওয়েবসাইট: ফাইল ও কোড নিরীক্ষা (৩০ নভেম্বর ২০২৬)
+উৎস: PGH_Health_Packages_Screenshot_Design_2026.zip
+
+যাচাইকৃত:
+- মোট ৮৮টি ফাইল, ২৯টি ছবি (সংশোধনের আগে)।
+- ZIP অখণ্ড, ৯টি HTML পেজ আছে।
+- HTML-এ উল্লিখিত স্থানীয় script, stylesheet, image, page link-এর কোনো অনুপস্থিত ফাইল পাওয়া যায়নি।
+- সব JavaScript ফাইলে Node.js syntax check সফল।
+- ৩৭টি Specialties seed, ১৭টি Package record, ৬টি Doctor seed record রয়েছে।
+- ২৭টি চালু ও ১০টি ভবিষ্যতের বিভাগ সংরক্ষিত।
+- Doctor-patient specialties ছবি ও thematic package images আছে।
+- PG008 প্যাকেজ নেই; পুরোনো ডেটাতেও এটি অনুপস্থিত। নতুন তথ্য অনুমান করে যোগ করা হয়নি।
+
+গুরুত্বপূর্ণ পাওয়া ত্রুটি এবং সংশোধন:
+- cms-public.js পুরোনো প্যাকেজ কার্ড দিয়ে নতুন ছবিভিত্তিক packageGrid-কে overwrite করছিল। এই দ্বৈত renderer বন্ধ করা হয়েছে।
+- package-showcase.js ভুল localStorage key (pgh_packages) ব্যবহার করছিল, অথচ Admin-এর key pgh_v3_packages। key সংশোধন করে Admin-এর তথ্য গ্রহণের ব্যবস্থা করা হয়েছে।
+- Health Packages-এর ছবি/পেজ/প্যাকেজ কোড/মূল্য/পরীক্ষার তালিকা ফাইল সংরক্ষিত।
+
+সীমাবদ্ধতা ও পরবর্তী কাজ:
+- স্বয়ংক্রিয় static file ও syntax পরীক্ষা বাস্তব ব্রাউজারে সব interaction সফল হওয়ার প্রমাণ নয়।
+- ডাক্তার/ম্যানেজমেন্টের browser localStorage বা IndexedDB-তে থাকা কাস্টম ডেটা ZIP-এর মধ্যে থাকে না; পৃথক backup দরকার।
+- Appointment WhatsApp request; confirmed booking নয়।
+- Admin authentication এবং কেন্দ্রীয় database এখনো production-ready নয়।
+- Admin ও কিছু dynamic content-এর বাংলা/ইংরেজি সম্পূর্ণ parity যাচাই/সমাপ্ত হয়নি।
+- সকল health package-এর প্রকৃত অনুমোদিত মূল্য, পরীক্ষা এবং চিকিৎসকের সময়সূচি হাসপাতালকে যাচাই করতে হবে।
+- পেজের ভিজ্যুয়াল, মোবাইল interaction, image load এবং appointment flow বাস্তব browser-এ পরীক্ষা প্রয়োজন।
+
+এই সংস্করণে পুরোনো ডিজাইন/ডেটা বাদ না দিয়ে শুধু শনাক্ত করা দুটি code collision সংশোধন করা হয়েছে।

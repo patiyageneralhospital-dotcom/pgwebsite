@@ -1,0 +1,18 @@
+PGH Website — Stage 4 verified status (03 December 2026)
+
+বাস্তবে সম্পন্ন ও যাচাইকৃত:
+- IndexedDB-তে আপলোড করা ছবি + Local Storage তথ্যসহ V2 JSON Backup এবং Restore কোড সংযোজন।
+- পুরোনো V1 JSON ব্যাকআপের জন্য backward compatibility।
+- Local Python HTTP server with password-protected Admin pages, session cookie, CSRF protection, password PBKDF2 hashing.
+- SQLite content store and explicit browser-to-database / database-to-browser manual sync.
+- 13টি HTTP/API/security/source checks PASS; 31টি JS syntax checks PASS.
+
+সীমাবদ্ধতা / বাস্তব পরীক্ষা অসম্পূর্ণ:
+- এই পরিবেশে Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR: UI-তে ক্লিক করে Add/Edit/Delete, ছবি আপলোড, Backup/Restore ও responsive layout পরীক্ষা করা যায়নি।
+- SQLite sync এখন ম্যানুয়াল এবং শুধু Local Storage content; uploaded images remain in IndexedDB and full backup.
+- এটি localhost-only development system; public production-grade authentication, multi-user roles, HTTPS, hosted DB এখনও হয়নি।
+- Online appointment confirmation, live report integration, domain/hosting/deployment intentionally excluded per user.
+- Doctor data completeness, BMDC, schedules need hospital verification; do not invent medical credentials.
+
+RUN: LOCAL_SERVER_GUIDE_BN.txt
+TEST: ../test_stage4.py (outside site folder; see packaged QA folder)

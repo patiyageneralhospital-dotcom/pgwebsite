@@ -1,0 +1,8 @@
+/* Homepage approved layout: compact intro, no extra cards. */
+#why-pgh.pgh-why{padding-top:30px!important;padding-bottom:30px!important;margin-top:0!important;margin-bottom:0!important;min-height:0!important}
+#why-pgh.pgh-why h2{margin:0 auto 12px!important}
+#why-pgh.pgh-why>p{margin:0 auto!important;max-width:1060px;line-height:1.7}
+#specialities{margin-top:0!important}
+#management .pgh-about-inline{margin-top:32px}
+#contact .pgh-location-inline{margin-top:28px}
+@media(max-width:700px){#why-pgh.pgh-why{padding-top:22px!important;padding-bottom:22px!important}#why-pgh.pgh-why h2{margin-bottom:10px!important}}

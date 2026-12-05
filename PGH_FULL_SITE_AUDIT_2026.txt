@@ -1,0 +1,26 @@
+PGH WEBSITE SOURCE AUDIT — 05 DECEMBER 2026
+
+Scope: 19 HTML pages, 32 JavaScript files, local assets and navigation.
+
+CONFIRMED SOURCE FINDINGS / FIXES
+1. Homepage specialties script re-created all card anchors on window focus. Removed this handler because it can detach the focused anchor before click/Enter activation.
+2. Added one early capture-phase navigation reliability script for homepage package and specialty links. Original href destinations are preserved; modifier-click and right-click remain native.
+3. Added sequence guard to homepage package image rendering to avoid stale asynchronous renders after a new render starts.
+4. Removed two unused experimental click interception scripts from distribution.
+5. Static local file references missing: 0. []
+6. JavaScript syntax errors: 0. []
+
+LIMITATIONS / REMAINING WORK
+- Real desktop/mobile interaction testing could not be completed in this environment (browser file access is blocked). Navigation is NOT claimed verified on the user's devices.
+- Appointment request uses WhatsApp handoff; it is not a confirmed online booking backend.
+- Report guide is informational; no live laboratory report retrieval integration is established.
+- Content/admin edits are stored locally in browser storage for parts of the site; they do not automatically synchronize between desktop and mobile.
+- Website is a prototype until hosting, HTTPS, production authentication, backups and server-side data persistence are configured and tested.
+- Medical content, package pricing, staff roster, consent and contact information require hospital-authorized editorial verification before publication.
+- Responsiveness was reviewed in CSS breakpoints; real device visual QA remains pending.
+
+TEST PLAN
+A. Open index.html on desktop and mobile, click first/last homepage package and specialty cards; verify correct detail.
+B. Test Tab+Enter, back button, language switch, and View All links.
+C. Test doctor search/filter, doctor profile, appointment WhatsApp handoff, emergency phone links, news/stories and management.
+D. Check admin edits, refresh, backup/export/import and another device (browser-local storage does not sync).

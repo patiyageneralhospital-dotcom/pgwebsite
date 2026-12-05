@@ -22,7 +22,9 @@ async function setImage(img,record){
  };
  img.addEventListener('error',()=>{img.removeAttribute('src');next()});await next();
 }
+let renderSequence=0;
 async function render(){
+ const sequence=++renderSequence;
  const lang=document.documentElement.lang==='en'?'en':'bn';const rows=items();
  host.innerHTML=rows.map(p=>{
   const name=window.PGHContentI18n?.packageName?.(p)||(lang==='bn'?(p.name_bn||p.name):p.name_en||p.name);
@@ -30,6 +32,7 @@ async function render(){
   return `<a class="pgh-photo-package" href="${esc(href)}" data-package-id="${esc(p.id||p.code||'')}" aria-label="${esc(name)}"><span class="pgh-package-overlay"></span><span class="pgh-package-text"><strong>${esc(name)}</strong><small>${lang==='bn'?'প্যাকেজ দেখুন':'View Package'} →</small></span></a>`;
  }).join('');
  for(let i=0;i<rows.length;i++){
+  if(sequence!==renderSequence)return;
   const card=host.children[i];if(!card)continue;
   const img=document.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';card.insertBefore(img,card.firstChild);
   // Use the same canonical image source as the working full package directory.

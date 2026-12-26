@@ -1,0 +1,292 @@
+[
+  {
+    "id": "DSC00154",
+    "title_bn": "তৃতীয় প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "3rd Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC00154.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "DSC00407",
+    "title_bn": "তৃতীয় প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "3rd Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC00407.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "DSC00439",
+    "title_bn": "তৃতীয় প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "3rd Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC00439.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "DSC03402",
+    "title_bn": "চতুর্থ প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "4th Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC03402.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "DSC03060",
+    "title_bn": "চতুর্থ প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "4th Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC03060.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "DSC03396",
+    "title_bn": "চতুর্থ প্রতিষ্ঠাবার্ষিকী ও বার্ষিক সাধারণ সভা",
+    "title_en": "4th Anniversary & Annual General Meeting",
+    "image": "assets/events/DSC03396.webp",
+    "tour": false,
+    "active": true,
+    "category": "events",
+    "cover": false
+  },
+  {
+    "id": "exterior-01",
+    "title_bn": "হাসপাতাল ও অ্যাম্বুলেন্স",
+    "title_en": "Hospital & ambulance",
+    "image": "assets/gallery/exterior-01.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": false
+  },
+  {
+    "id": "exterior-02",
+    "title_bn": "হাসপাতাল ভবনের সামনের দৃশ্য",
+    "title_en": "Hospital front view",
+    "image": "assets/gallery/exterior-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": true
+  },
+  {
+    "id": "exterior-03",
+    "title_bn": "হাসপাতাল ভবনের পার্শ্বদৃশ্য",
+    "title_en": "Hospital exterior — side view",
+    "image": "assets/gallery/exterior-03.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": false
+  },
+  {
+    "id": "exterior-04",
+    "title_bn": "রাতে হাসপাতালের বাইরের দৃশ্য",
+    "title_en": "Hospital exterior at night",
+    "image": "assets/gallery/exterior-04.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": false
+  },
+  {
+    "id": "exterior-05",
+    "title_bn": "আলোকিত হাসপাতাল ভবন",
+    "title_en": "Illuminated hospital building",
+    "image": "assets/gallery/exterior-05.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": false
+  },
+  {
+    "id": "exterior-08",
+    "title_bn": "হাসপাতালের পূর্ণাঙ্গ রাতের দৃশ্য",
+    "title_en": "Hospital building at night",
+    "image": "assets/gallery/exterior-08.webp",
+    "tour": true,
+    "active": true,
+    "category": "exterior",
+    "cover": false
+  },
+  {
+    "id": "reception-02",
+    "title_bn": "প্রধান রিসেপশন",
+    "title_en": "Main reception",
+    "image": "assets/gallery/reception-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "reception",
+    "cover": true
+  },
+  {
+    "id": "emergency-02",
+    "title_bn": "জরুরি বিভাগের প্রবেশপথ",
+    "title_en": "Emergency entrance",
+    "image": "assets/gallery/emergency-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "emergency",
+    "cover": true
+  },
+  {
+    "id": "radiology-02",
+    "title_bn": "ডিজিটাল এক্স-রে কক্ষ",
+    "title_en": "Digital X-ray room",
+    "image": "assets/gallery/radiology-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "radiology",
+    "cover": true
+  },
+  {
+    "id": "dental-03",
+    "title_bn": "ডেন্টাল ইউনিট",
+    "title_en": "Dental unit",
+    "image": "assets/gallery/dental-03.webp",
+    "tour": true,
+    "active": true,
+    "category": "dental",
+    "cover": true
+  },
+  {
+    "id": "ot-01",
+    "title_bn": "নবজাতক পরিচর্যার কক্ষ",
+    "title_en": "Newborn care room",
+    "image": "assets/gallery/ot-01.webp",
+    "tour": true,
+    "active": true,
+    "category": "ot",
+    "cover": false
+  },
+  {
+    "id": "ot-02",
+    "title_bn": "অপারেশন থিয়েটারের অভ্যন্তর",
+    "title_en": "Operation theatre interior",
+    "image": "assets/gallery/ot-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "ot",
+    "cover": false
+  },
+  {
+    "id": "ot-03",
+    "title_bn": "অপারেশন থিয়েটার",
+    "title_en": "Operation theatre",
+    "image": "assets/gallery/ot-03.webp",
+    "tour": true,
+    "active": true,
+    "category": "ot",
+    "cover": true
+  },
+  {
+    "id": "wards-01",
+    "title_bn": "নার্স স্টেশন",
+    "title_en": "Nurse station",
+    "image": "assets/gallery/wards-01.webp",
+    "tour": true,
+    "active": true,
+    "category": "wards",
+    "cover": false
+  },
+  {
+    "id": "wards-02",
+    "title_bn": "মহিলা সাধারণ ওয়ার্ড",
+    "title_en": "Female general ward",
+    "image": "assets/gallery/wards-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "wards",
+    "cover": false
+  },
+  {
+    "id": "wards-03",
+    "title_bn": "ওয়ার্ডের করিডোর",
+    "title_en": "Ward corridor",
+    "image": "assets/gallery/wards-03.webp",
+    "tour": true,
+    "active": true,
+    "category": "wards",
+    "cover": false
+  },
+  {
+    "id": "wards-05",
+    "title_bn": "কেবিনের বাইরের করিডোর",
+    "title_en": "Cabin corridor",
+    "image": "assets/gallery/wards-05.webp",
+    "tour": true,
+    "active": true,
+    "category": "wards",
+    "cover": false
+  },
+  {
+    "id": "wards-07",
+    "title_bn": "শিশু সাধারণ ওয়ার্ড",
+    "title_en": "Paediatric general ward",
+    "image": "assets/gallery/wards-07.webp",
+    "tour": true,
+    "active": true,
+    "category": "wards",
+    "cover": false
+  },
+  {
+    "id": "corridors-06",
+    "title_bn": "অপেক্ষার স্থান ও কাউন্টার",
+    "title_en": "Waiting area & counter",
+    "image": "assets/gallery/corridors-06.webp",
+    "tour": true,
+    "active": true,
+    "category": "corridors",
+    "cover": true
+  },
+  {
+    "id": "conference-01",
+    "title_bn": "কনফারেন্স ও প্রশিক্ষণ কক্ষ",
+    "title_en": "Conference & training room",
+    "image": "assets/gallery/conference-01.webp",
+    "tour": true,
+    "active": true,
+    "category": "conference",
+    "cover": false
+  },
+  {
+    "id": "conference-02",
+    "title_bn": "কনফারেন্স কক্ষের অন্য দৃশ্য",
+    "title_en": "Conference room — another view",
+    "image": "assets/gallery/conference-02.webp",
+    "tour": true,
+    "active": true,
+    "category": "conference",
+    "cover": false
+  },
+  {
+    "id": "conference-03",
+    "title_bn": "কনফারেন্স টেবিল ও কক্ষ",
+    "title_en": "Conference table & room",
+    "image": "assets/gallery/conference-03.webp",
+    "tour": true,
+    "active": true,
+    "category": "conference",
+    "cover": true
+  },
+  {
+    "id": "admin-01",
+    "title_bn": "প্রশাসনিক কার্যালয়",
+    "title_en": "Administrative office",
+    "image": "assets/gallery/admin-01.webp",
+    "tour": true,
+    "active": true,
+    "category": "admin",
+    "cover": true
+  }
+]

@@ -1,0 +1,1 @@
+(()=>{if(!['http:','https:'].includes(location.protocol)||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true)return;const page=location.pathname.split('/').pop()||'index.html';fetch('/api/public/view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page}),keepalive:true,credentials:'omit'}).catch(()=>{})})();

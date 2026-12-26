@@ -1,0 +1,15 @@
+(function(root){
+const groups=[['Medicine','মেডিসিন'],['Cardiology','হৃদরোগ'],['Respiratory Medicine','বক্ষব্যাধি'],['Gastroenterology','পরিপাকতন্ত্র ও লিভার'],['Gynecology & Obstetrics','গাইনি ও প্রসূতি'],['Neonatal & Child Health','নবজাতক ও শিশুরোগ'],['Pediatric Surgery','শিশু সার্জারি'],['ENT','নাক, কান ও গলা'],['Neurology','নিউরোমেডিসিন'],['Orthopedics','অর্থোপেডিকস'],['General Surgery','জেনারেল সার্জারি'],['Urology','ইউরোলজি'],['Dermatology & Allergy','চর্মরোগ ও অ্যালার্জি'],["Endocrinologist · Diabetes, Thyroid & Hormone Specialist","এন্ডোক্রাইনোলজিস্ট · ডায়াবেটিস, থাইরয়েড ও হরমোন বিশেষজ্ঞ"],['Rheumatology','রিউমাটোলজি (বাতরোগবিদ্যা)'],['Radiology & Imaging','রেডিওলজি ও আলট্রাসনোগ্রাফি'],['Anesthesiology','অ্যানেস্থেসিওলজি'],['Dental','দন্তরোগ'],['Other / Unconfirmed','অন্যান্য / বিভাগ অনিশ্চিত']];
+// Match the full bilingual department, not only the first (possibly stale) English value.
+const endocrineAlias=s=>/^(?:endocr|diabet|thyroid|hormone|এন্ডোক্রাইন|এনডোক্রাইন|এন্ডোক্রিন|ডায়াবেটিস|ডায়াবেটিস|ডায়াবিটিস|ডায়াবিটিস|থাইরয়েড|থাইরয়েড|হরমোন)/i.test(String(s||'').trim());
+function group(d){
+ const fields=[d.specialty_en,d.specialty,d.specialty_bn].map(s=>String(s||'').trim().toLowerCase()).filter(Boolean);
+ const tests=[/^medicine/,/^cardiology/,/^(respiratory|chest|asthma|pulmonology)/,/^gastro/,/^gyne/,/^(pediatrics|paediatrics|neonatal|neonate|child health)/,/^pediatric surgery/,/^ent\b/,/^neuro/,/^orthop/,/^(general\b.*(?:surgery|surgeon)|laparoscopic.*(?:surgery|surgeon)|colorectal.*(?:surgery|surgeon)|breast.*(?:surgery|surgeon)|surgery|surgical)/,/^urology/,/^dermat/,/^endocr/,/^rheumat/,/^(radiology|ultrasonography)/,/^anesth/,/dental/];
+ for(const s of fields){if(endocrineAlias(s))return 13;if(/^(হাঁপানি|যক্ষ্মা|বক্ষব্যাধি|শ্বাসতন্ত্র)/.test(s))return 2;if(/^(নবজাতক|শিশুরোগ|শিশু স্বাস্থ্য)/.test(s))return 5;if(/^(অধ্যাপক সার্জারি|জেনারেল.*সার্জারি|ল্যাপারোস্কোপিক.*সার্জারি|কোলোরেক্টাল.*সার্জারি|সার্জারি|শল্যচিকিৎসা)/.test(s))return 10;const i=tests.findIndex(r=>r.test(s));if(i>=0)return i;const exact=groups.findIndex(g=>g.some(x=>x.toLowerCase()===s));if(exact>=0&&exact<18)return exact;}
+ // Legacy Aminul record can have an unrecognized/empty department translation.
+ if(d.id==='pgh-added-20261202-1')return 13;
+ return 18;
+}
+function rank(d){let s=(d.designation_en||d.designation||'').toLowerCase();if(/associate professor/.test(s))return 1;if(/assistant professor/.test(s))return 2;if(/\bprofessor\b/.test(s)||/^professor\b/i.test(d.name_en||d.name||''))return 0;if(/senior consultant/.test(s))return 3;if(/junior consultant/.test(s))return 5;if(/\bconsultant\b/.test(s))return 4;return 6;}
+function order(d){return d.display_order!==undefined&&String(d.display_order).trim()!==''&&Number.isFinite(Number(d.display_order))?Number(d.display_order):Infinity;}
+function sort(ds){return [...ds].sort((a,b)=>group(a)-group(b)||(order(a)===order(b)?0:order(a)<order(b)?-1:1)||rank(a)-rank(b));}root.PGHDoctorOrder={groups,group,rank,sort,endocrineAlias};})(typeof window==='undefined'?globalThis:window);

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pgh-bundled-video-1222",
+    "title": "হাসপাতালের পরিচিতি — প্রচারমূলক ভিডিও",
+    "title_bn": "হাসপাতালের পরিচিতি — প্রচারমূলক ভিডিও",
+    "title_en": "Hospital introduction — promotional video",
+    "image": "assets/sliders/PGH_Homepage_1222.webp",
+    "video": "assets/sliders/PGH_Homepage_1222.mp4",
+    "active": true
+  },
+  {
+    "id": "pgh-bundled-1",
+    "title": "পটিয়া জেনারেল হসপিটাল এন্ড ডায়াগনস্টিক",
+    "title_bn": "পটিয়া জেনারেল হসপিটাল এন্ড ডায়াগনস্টিক",
+    "title_en": "Patiya General Hospital & Diagnostic",
+    "image": "assets/sliders/PGH_Slider_01.webp",
+    "active": true
+  },
+  {
+    "id": "pgh-bundled-2",
+    "title": "২৪ ঘণ্টা ডায়াগনস্টিক সেবা",
+    "title_bn": "২৪ ঘণ্টা ডায়াগনস্টিক সেবা",
+    "title_en": "24-hour diagnostic tests",
+    "image": "assets/sliders/PGH_Diagnostic_1224.webp",
+    "active": true
+  },
+  {
+    "id": "pgh-bundled-3",
+    "title": "২৪ ঘণ্টা জরুরি ও ডায়াগনস্টিক সেবা",
+    "title_bn": "২৪ ঘণ্টা জরুরি ও ডায়াগনস্টিক সেবা",
+    "title_en": "24-hour emergency and diagnostic services",
+    "image": "assets/sliders/PGH_Slider_03.webp",
+    "active": true
+  },
+  {
+    "id": "pgh-bundled-4",
+    "title": "২৪/৭ জরুরি সেবা",
+    "title_bn": "২৪/৭ জরুরি সেবা",
+    "title_en": "24/7 Emergency Care",
+    "image": "assets/sliders/PGH_Emergency_1224.webp",
+    "active": true
+  },
+  {
+    "id": "pgh-bundled-video-1224",
+    "title": "হাসপাতালের নতুন ভিডিও",
+    "title_bn": "হাসপাতালের নতুন ভিডিও",
+    "title_en": "Hospital video",
+    "image": "assets/sliders/PGH_Homepage_1224.webp",
+    "video": "assets/sliders/PGH_Homepage_1224.mp4",
+    "active": true
+  }
+]

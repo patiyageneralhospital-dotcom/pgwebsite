@@ -1,0 +1,11 @@
+#doctors .doctor-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#doctors .doctor{min-width:0;overflow:hidden;border:1px solid #dce9ee;border-radius:16px;box-shadow:0 7px 24px #102b4b0b;text-align:center}
+#doctors .doctor-photo{height:248px;background:linear-gradient(145deg,#eaf6f8,#f4f8fb);overflow:hidden}
+#doctors .doctor-photo img{width:100%;height:100%;object-fit:contain!important;object-position:center center}
+#doctors .doctor h3{color:#102b4b;line-height:1.35;margin:16px 10px 5px;overflow-wrap:anywhere}
+#doctors .doctor small{color:#087e86;font-weight:700}
+#doctors .doctor p{overflow-wrap:anywhere}
+#doctors .pgh-doctor-actions{flex-wrap:wrap;justify-content:center}
+#doctors .pgh-doctor-actions>*{min-width:0;flex:1 1 125px}
+@media(max-width:950px){#doctors .doctor-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:540px){#doctors .doctor-grid{grid-template-columns:minmax(0,1fr)}#doctors .doctor-photo{height:260px}}

@@ -1,0 +1,10 @@
+/* PGH cross-device accessibility and layout hardening */
+*,*::before,*::after{box-sizing:border-box}html{overflow-x:clip;-webkit-text-size-adjust:100%}body{max-width:100%;overflow-x:clip}img,video,iframe{max-width:100%}img{height:auto}input,select,textarea,button{max-width:100%;font:inherit}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #0e9f9b;outline-offset:2px}@media(max-width:767px){.container,.wrap,main{max-width:100%;min-width:0}table{display:block;overflow-x:auto;max-width:100%}input,select,textarea{font-size:16px!important}button,.btn{min-height:42px}.pkg-detail{display:block!important;margin:12px!important;padding:16px!important}.nav{flex-wrap:wrap}.nav-links{flex-wrap:wrap}h1{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* PGH slider: preserve circular indicators without global mobile button stretching. */
+@media(max-width:767px){
+ .pgh-wide-dots{gap:2px;align-items:center}
+ .pgh-wide-dots button{width:18px;height:24px;min-height:0;flex:0 0 18px;display:grid;place-items:center;border:0;background:transparent;border-radius:0}
+ .pgh-wide-dots button::before{content:"";width:8px;height:8px;box-sizing:border-box;border:1px solid #fff;border-radius:50%;background:#234a6b}
+ .pgh-wide-dots button.active{background:transparent}
+ .pgh-wide-dots button.active::before{background:#1ad1d1}
+}
